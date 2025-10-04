@@ -1,0 +1,26 @@
+[4.591s] Invoking command in '/home/user/Arm/src/arm_pkg': PYTHONPATH=/home/user/Arm/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Arm/install/arm_pkg/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/user/Arm/build/arm_pkg/build install --record /home/user/Arm/build/arm_pkg/install.log --single-version-externally-managed install_data
+[5.481s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[5.482s]   warnings.warn(msg)
+[6.086s] running egg_info
+[6.169s] writing ../../build/arm_pkg/arm_pkg.egg-info/PKG-INFO
+[6.171s] writing dependency_links to ../../build/arm_pkg/arm_pkg.egg-info/dependency_links.txt
+[6.172s] writing entry points to ../../build/arm_pkg/arm_pkg.egg-info/entry_points.txt
+[6.174s] writing requirements to ../../build/arm_pkg/arm_pkg.egg-info/requires.txt
+[6.174s] writing top-level names to ../../build/arm_pkg/arm_pkg.egg-info/top_level.txt
+[6.371s] reading manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[6.377s] writing manifest file '../../build/arm_pkg/arm_pkg.egg-info/SOURCES.txt'
+[6.377s] running build
+[6.378s] running build_py
+[6.378s] copying arm_pkg/arm_pkg_node.py -> /home/user/Arm/build/arm_pkg/build/lib/arm_pkg
+[6.378s] running install
+[6.394s] running install_lib
+[6.490s] running install_data
+[6.491s] copying launch/gazebo_arm_launch.py -> /home/user/Arm/install/arm_pkg/share/arm_pkg/launch
+[6.492s] copying urdf/robot_arm.urdf.xacro -> /home/user/Arm/install/arm_pkg/share/arm_pkg/urdf
+[6.492s] running install_egg_info
+[6.673s] removing '/home/user/Arm/install/arm_pkg/lib/python3.10/site-packages/arm_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[6.675s] Copying ../../build/arm_pkg/arm_pkg.egg-info to /home/user/Arm/install/arm_pkg/lib/python3.10/site-packages/arm_pkg-0.0.0-py3.10.egg-info
+[6.676s] running install_scripts
+[7.481s] Installing arm_pkg_node script to /home/user/Arm/install/arm_pkg/lib/arm_pkg
+[7.482s] writing list of installed files to '/home/user/Arm/build/arm_pkg/install.log'
+[7.606s] Invoked command in '/home/user/Arm/src/arm_pkg' returned '0': PYTHONPATH=/home/user/Arm/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Arm/install/arm_pkg/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/arm_pkg build --build-base /home/user/Arm/build/arm_pkg/build install --record /home/user/Arm/build/arm_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,33 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Controller update rate in Hz (100 is standard)
+
+    # 1. JOINT STATE BROADCASTER (Required to publish /joint_states)
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    # 2. JOINT TRAJECTORY CONTROLLER (Best way to command multiple joints)
+    arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+      ros__parameters:
+        joints:
+          - shoulder_joint
+          - elbow_joint
+          - wrist_joint
+        command_interface: position # We are commanding position
+        state_interface: position
+        
+        # PID control parameters (often tuned for real or simulated hardware)
+        gains:
+          shoulder_joint:
+            p: 100.0
+            i: 0.01
+            d: 1.0
+          elbow_joint:
+            p: 100.0
+            i: 0.01
+            d: 1.0
+          wrist_joint:
+            p: 50.0
+            i: 0.01
+            d: 0.5

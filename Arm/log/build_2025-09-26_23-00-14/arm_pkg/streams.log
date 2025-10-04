@@ -1,0 +1,19 @@
+[1.010s] Invoking command in '/home/user/Arm/build/arm_pkg': PYTHONPATH=/home/user/Arm/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Arm/install/arm_pkg/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/Arm/build/arm_pkg/build --no-deps symlink_data
+[1.240s] /usr/local/lib/python3.10/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.240s]   warnings.warn(msg)
+[1.478s] running develop
+[1.795s] running egg_info
+[1.816s] writing arm_pkg.egg-info/PKG-INFO
+[1.817s] writing dependency_links to arm_pkg.egg-info/dependency_links.txt
+[1.817s] writing entry points to arm_pkg.egg-info/entry_points.txt
+[1.817s] writing requirements to arm_pkg.egg-info/requires.txt
+[1.817s] writing top-level names to arm_pkg.egg-info/top_level.txt
+[1.859s] reading manifest file 'arm_pkg.egg-info/SOURCES.txt'
+[1.861s] writing manifest file 'arm_pkg.egg-info/SOURCES.txt'
+[1.892s] running build_ext
+[1.892s] Creating /home/user/Arm/install/arm_pkg/lib/python3.10/site-packages/arm-pkg.egg-link (link to .)
+[1.893s] Installing arm_pkg_node script to /home/user/Arm/install/arm_pkg/lib/arm_pkg
+[1.893s] 
+[1.893s] Installed /home/user/Arm/build/arm_pkg
+[1.893s] running symlink_data
+[1.927s] Invoked command in '/home/user/Arm/build/arm_pkg' returned '0': PYTHONPATH=/home/user/Arm/build/arm_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/Arm/install/arm_pkg/lib/python3.10/site-packages:${PYTHONPATH} _=/usr/bin/env /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/Arm/build/arm_pkg/build --no-deps symlink_data

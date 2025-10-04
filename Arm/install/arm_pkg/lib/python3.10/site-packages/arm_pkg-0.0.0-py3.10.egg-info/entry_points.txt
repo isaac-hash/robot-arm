@@ -1,0 +1,2 @@
+[console_scripts]
+arm_pkg_node = arm_pkg.arm_pkg_node:main
